@@ -1,0 +1,20 @@
+package com.example.demo.executor;
+
+import com.sairaj.jobinfra.executor.JobExecutor;
+import com.sairaj.jobinfra.core.Job;
+import org.springframework.stereotype.Component;
+
+@Component
+public class DemoExecutor implements JobExecutor {
+
+    @Override
+    public String getHandlerName() {
+        return "demo.task";
+    }
+
+    @Override
+    public void execute(Job job) throws Exception{
+        if(1==2) throw new Exception("Failed..");
+        System.out.println("DemoExecutor executed: " + job.getPayload());
+    }
+}
