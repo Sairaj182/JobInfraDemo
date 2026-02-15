@@ -14,7 +14,8 @@ public class DemoExecutor implements JobExecutor {
 
     @Override
     public void execute(Job job) throws Exception{
-        if(1==2) throw new Exception("Failed..");
-        System.out.println("DemoExecutor executed: " + job.getPayload());
+        // if(1==1) throw new Exception("Failed..");
+        Thread.sleep(1000);
+        System.out.println("1s DemoExecutor executed -> thread: " + Thread.currentThread().getName() + "; "+job.getPayload());
     }
 }
