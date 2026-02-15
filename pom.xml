@@ -44,7 +44,7 @@
         <dependency>
             <groupId>com.github.Sairaj182</groupId>
             <artifactId>JobInfraPluggable</artifactId>
-            <version>1.0.1</version>
+            <version>1.0.4</version>
         </dependency>
 
 
